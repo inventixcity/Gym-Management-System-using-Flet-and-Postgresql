@@ -1,0 +1,1 @@
+CALL sp_add_member(%s, %s, %s, %s, %s, %s, %s, %s, %s, NULL)

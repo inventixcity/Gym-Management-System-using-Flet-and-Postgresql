@@ -1,0 +1,1 @@
+DELETE FROM Equipment WHERE equipment_id = %s;

@@ -1,0 +1,1 @@
+UPDATE Staff SET password_hash = %s WHERE email = %s

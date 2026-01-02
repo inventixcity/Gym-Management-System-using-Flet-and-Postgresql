@@ -1,0 +1,1 @@
+SELECT staff_id, name, role FROM Staff WHERE email = %s AND password_hash = %s

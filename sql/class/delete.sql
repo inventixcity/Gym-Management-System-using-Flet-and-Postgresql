@@ -1,0 +1,1 @@
+DELETE FROM Class WHERE class_id = %s;

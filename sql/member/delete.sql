@@ -1,0 +1,1 @@
+DELETE FROM Member WHERE member_id = %s;

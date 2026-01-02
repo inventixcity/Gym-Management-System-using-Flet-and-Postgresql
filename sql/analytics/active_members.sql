@@ -1,0 +1,1 @@
+SELECT status, COUNT(*) as count FROM Member GROUP BY status;

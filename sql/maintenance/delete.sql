@@ -1,0 +1,1 @@
+DELETE FROM MaintenanceLog WHERE log_id = %s;

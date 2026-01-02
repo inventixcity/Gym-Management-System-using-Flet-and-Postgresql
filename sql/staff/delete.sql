@@ -1,0 +1,1 @@
+DELETE FROM Staff WHERE staff_id=%s;

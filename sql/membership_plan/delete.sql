@@ -1,0 +1,1 @@
+DELETE FROM MembershipPlan WHERE plan_id = %s;

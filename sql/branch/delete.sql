@@ -1,0 +1,1 @@
+DELETE FROM Branch WHERE branch_id=%s;

@@ -1,0 +1,1 @@
+SELECT branch_id, name, city, email FROM Branch WHERE email = %s AND password_hash = %s

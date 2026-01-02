@@ -1,0 +1,1 @@
+SELECT * FROM Branch ORDER BY branch_id;
